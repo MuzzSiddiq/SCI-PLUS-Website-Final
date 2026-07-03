@@ -49,7 +49,7 @@ export default function home() {
           </h1>
 
            <p className="text-lg text-slate-300 mt-6 max-w-xl">
-            SCI+ connects you with trusted cleaning and home service professionals
+            SCI Plus R Lasallel Chateaugauy connects you with trusted cleaning and home service professionals
             for fast, secure, and reliable help.
            </p>
 
@@ -130,7 +130,7 @@ export default function home() {
         <div className="max-w-7xl mx-auto px-6">
             <div className="text-center mb-16">
             <p className="text-emerald-400 font-semibold uppercase tracking-widest">
-                Why Choose SCI+
+                Why Choose SCI Plus R Lasallel Chateaugauy
             </p>
 
             <h2 className="text-4xl md:text-5xl font-bold mt-4 text-white">
@@ -139,7 +139,7 @@ export default function home() {
 
             <p className="mt-6 text-slate-300 max-w-2xl mx-auto text-lg">
                 From booking trusted professionals to secure payments and live
-                communication, SCI+ gives you everything you need in one place.
+                communication, SCI Plus R Lasallel Chateaugauy gives you everything you need in one place.
             </p>
             </div>
 
@@ -170,11 +170,13 @@ export default function home() {
         <div className="bg-emerald-700 text-white rounded-3xl p-10 flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
             <h2 className="text-3xl font-bold">Ready to book your next service?</h2>
-            <p className="text-emerald-100 mt-2">Download SCI+ and get started today.</p>
+            <p className="text-emerald-100 mt-2">Download SCI Plus R Lasallel Chateaugauy and get started today.</p>
             </div>
 
             <div className="flex gap-4">
-            <button className="bg-black px-6 py-3 rounded-xl">App Store</button>
+                {/* TODO: Replace link to app in App store once published */}
+            <button className="bg-black px-6 py-3 rounded-xl">App Store</button> 
+                {/* TODO: Replace link to app in Google Play store once published */}
             <button className="bg-black px-6 py-3 rounded-xl">Google Play</button>
             </div>
         </div>

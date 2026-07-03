@@ -35,7 +35,7 @@ export default function HowItWorks() {
           </h1>
 
           <p className="text-lg text-slate-300 leading-8">
-            SCI+ keeps the process simple from the moment you request a service
+            SCI Plus R Lasallel Chateaugauy keeps the process simple from the moment you request a service
             to the moment the job is complete.
           </p>
         </div>

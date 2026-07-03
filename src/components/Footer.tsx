@@ -3,13 +3,13 @@ import { Link } from "react-router-dom";
 export default function Footer() {
   return (
     <footer className="bg-slate-950 text-white py-12">
-      <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10">
-        <div>
-          <h2 className="text-2xl font-bold text-emerald-400">SCI+</h2>
+      <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-center gap-24">
+        <div className="w-72">
+          <h2 className="text-2xl font-bold text-emerald-400">SCI Plus R Lasallel Chateaugauy</h2>
           <p className="text-slate-400 mt-3">Home services, made simple.</p>
         </div>
 
-        <div>
+        <div className="w-72">
           <h3 className="font-bold mb-3">Quick Links</h3>
           <div className="space-y-2 text-slate-400">
             <Link to="/" className="block">Home</Link>
@@ -19,13 +19,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div>
-          <h3 className="font-bold mb-3">Legal</h3>
-          <p className="text-slate-400">Privacy Policy</p>
-          <p className="text-slate-400">Terms of Service</p>
-        </div>
-
-        <div>
+        <div className="w-72"> 
           <h3 className="font-bold mb-3">Contact</h3>
           <p className="text-slate-400">lasalle@sciplus.ca</p>
           <p className="text-slate-400">+1 (438) 230-9661</p>
@@ -33,7 +27,7 @@ export default function Footer() {
       </div>
 
       <p className="text-center text-slate-500 mt-10">
-        © 2025 SCI+. All rights reserved.
+        © 2026 SCI Plus R Lasallel Chateaugauy. All rights reserved.
       </p>
     </footer>
   );

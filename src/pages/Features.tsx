@@ -53,7 +53,7 @@ export default function Features() {
         </h1>
 
         <p className="text-lg text-slate-300 max-w-2xl mb-14 leading-8">
-          SCI+ helps customers book, manage, communicate, and pay for trusted
+          SCI Plus R Lasallel Chateaugauy helps customers book, manage, communicate, and pay for trusted
           home services through one modern platform.
         </p>
 

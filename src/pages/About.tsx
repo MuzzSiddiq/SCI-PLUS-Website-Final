@@ -9,7 +9,7 @@ const values = [
   {
     icon: Sparkles,
     title: "Quality",
-    text: "SCI+ is built around cleaner, safer, and more consistent service experiences.",
+    text: "SCI Plus R Lasallel Chateaugauy is built around cleaner, safer, and more consistent service experiences.",
   },
   {
     icon: Handshake,
@@ -25,7 +25,7 @@ export default function About() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div>
             <p className="text-emerald-400 font-semibold uppercase tracking-widest">
-              About SCI+
+              About SCI Plus R Lasallel Chateaugauy
             </p>
 
             <h1 className="text-5xl font-bold mt-4 mb-6 leading-tight">
@@ -33,14 +33,14 @@ export default function About() {
             </h1>
 
             <p className="text-lg text-slate-300 leading-8 mb-6">
-              SCI+ is a Canadian home services platform that connects customers
+              SCI Plus R Lasallel Chateaugauy is a Canadian home services platform that connects customers
               with trusted local professionals. Our goal is to make home
               services easier, safer, and more transparent.
             </p>
 
             <p className="text-lg text-slate-300 leading-8">
               Whether you need cleaning, maintenance, or other home services,
-              SCI+ helps you find reliable professionals, book quickly, and pay
+              SCI Plus R Lasallel Chateaugauy helps you find reliable professionals, book quickly, and pay
               securely through the app.
             </p>
           </div>
