@@ -175,9 +175,18 @@ export default function home() {
 
             <div className="flex gap-4">
                 {/* TODO: Replace link to app in App store once published */}
-            <button className="bg-black px-6 py-3 rounded-xl">App Store</button> 
-                {/* TODO: Replace link to app in Google Play store once published */}
-            <button className="bg-black px-6 py-3 rounded-xl">Google Play</button>
+                <button className="bg-black px-6 py-3 rounded-xl">
+                    App Store
+                </button>
+
+                <a
+                    href="https://play.google.com/store/apps/details?id=com.sciplus.marketplace"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-black px-6 py-3 rounded-xl"
+                >
+                    Google Play
+                </a>
             </div>
         </div>
       </section>
